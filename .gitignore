@@ -1,0 +1,17 @@
+# Entorno virtual: se recrea con `uv sync` a partir de pyproject.toml y uv.lock.
+# Depende de cada máquina y pesa mucho.
+.venv/
+
+# Caché de Python: versiones compiladas de los .py que Python regenera solo.
+__pycache__/
+
+# Puntos de control de Jupyter: copias automáticas de los notebooks.
+.ipynb_checkpoints/
+
+# Basura de macOS: el Finder guarda aquí cómo ves cada carpeta.
+.DS_Store
+
+# Claves y contraseñas de APIs. Nunca deben llegar a GitHub.
+.env
+# Instrucciones para Claude: contienen datos personales, se quedan solo en local.
+CLAUDE.md
